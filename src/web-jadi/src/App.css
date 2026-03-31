@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: #0f172a;
+  color: white;
+}
+
+/* Membuat Header lebih besar dan judul di tengah */
+.main-header {
+  background-color: #1e293b; /* Warna background gelap yang elegan */
+  padding: 40px 20px;       /* Membuat header lebih tinggi/besar */
+  width: 100%;
+  display: flex;
+  justify-content: center;  /* Menaruh konten di tengah secara horizontal */
+  align-items: center;      /* Menaruh konten di tengah secara vertikal */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  margin-bottom: 30px;
+}
+
+.header-content {
+  max-width: 1200px;
+  width: 100%;
+  text-align: center;       /* Memastikan teks benar-benar di tengah */
+}
+
+.logo-text {
+  font-size: 3rem;          /* Ukuran tulisan lebih besar */
+  font-weight: bold;
+  color: #ffffff;
+  margin: 0;
+  letter-spacing: 2px;      /* Memberi jarak antar huruf agar mewah */
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Efek bayangan teks */
+}
